@@ -21,7 +21,7 @@
 		"react-dom": "^18.3.1",
 		"seedrandom": "^3.0.5",
 		"shiki": "^3.2.1",
-		"styled-components": "^6.1.13",
+		"styled-components": "^6.1.19",
 		"tailwind-merge": "^2.6.0",
 		"tailwindcss": "^4.0.0"
 	},
