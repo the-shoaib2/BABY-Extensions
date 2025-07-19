@@ -104,7 +104,7 @@
 		"@vitest/ui": "^3.2.3",
 		"identity-obj-proxy": "^3.0.0",
 		"jest": "^29.7.0",
-		"jest-environment-jsdom": "^29.7.0",
+		"jest-environment-jsdom": "^30.0.4",
 		"jest-simple-dot-reporter": "^1.0.5",
 		"jsdom": "^26.0.0",
 		"storybook": "^8.4.7",
