@@ -1,0 +1,134 @@
+{
+	"welcome": {
+		"greeting": "baby Code'a hoş geldiniz!",
+		"introText1": "baby Code ücretsiz, açık kaynaklı bir AI kodlama ajanıdır.",
+		"introText2": "Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1 ve 450+ diğer en yeni AI modelleri ile çalışır.",
+		"introText3": "Ücretsiz hesap oluşturun ve herhangi bir AI modeli ile kullanabilceğiniz $20 değerinde token alın.",
+		"ctaButton": "Ücretsiz hesap oluştur",
+		"manualModeButton": "Kendi API anahtarınızı kullanın",
+		"alreadySignedUp": "Zaten kaydoldunuz mu?",
+		"loginText": "Buradan giriş yapın"
+	},
+	"lowCreditWarning": {
+		"addCredit": "Kredi Ekle",
+		"lowBalance": "baby Code bakiyeniz düşük"
+	},
+	"notifications": {
+		"toolRequest": "Araç isteği onay bekliyor",
+		"browserAction": "Tarayıcı eylemi onay bekliyor",
+		"command": "Komut onay bekliyor"
+	},
+	"settings": {
+		"sections": {
+			"mcp": "MCP Sunucuları"
+		},
+		"contextManagement": {
+			"allowVeryLargeReads": {
+				"label": "Çok büyük dosya okumalarına izin ver",
+				"description": "Etkinleştirildiğinde, baby Code bağlam penceresini taşma olasılığı yüksek olsa bile çok büyük dosya veya MCP çıktı okumalarını gerçekleştirir (içerik boyutu bağlam penceresinin %80'inden fazla)."
+			}
+		},
+		"provider": {
+			"account": "baby Code Hesabı",
+			"apiKey": "baby Code API Anahtarı",
+			"login": "baby Code'a giriş yap",
+			"logout": "baby Code'dan çıkış yap"
+		},
+		"systemNotifications": {
+			"label": "Sistem bildirimlerini etkinleştir",
+			"description": "Etkinleştirildiğinde, baby Code görev tamamlama veya hatalar gibi önemli olaylar için sistem bildirimleri gönderecektir.",
+			"testButton": "Bildirimi test et",
+			"testTitle": "baby Code",
+			"testMessage": "Bu baby Code'dan bir test bildirimidir."
+		}
+	},
+	"chat": {
+		"condense": {
+			"wantsToCondense": "baby Code konuşmanı özetlemek istiyor",
+			"condenseConversation": "Konuşmayı Özetle"
+		}
+	},
+	"newTaskPreview": {
+		"task": "Görev"
+	},
+	"profile": {
+		"title": "Profil",
+		"dashboard": "Kontrol Paneli",
+		"logOut": "Çıkış Yap",
+		"currentBalance": "MEVCUT BAKİYE",
+		"loading": "Yükleniyor..."
+	},
+	"docs": "Belgeler",
+	"rules": {
+		"tooltip": "baby Code Kuralları ve İş Akışlarını Yönet",
+		"ariaLabel": "baby Code Kuralları",
+		"tabs": {
+			"rules": "Kurallar",
+			"workflows": "İş Akışları"
+		},
+		"description": {
+			"rules": "Kurallar, baby Code'a tüm modlarda ve tüm promptlarda uyması gereken talimatlar sağlamanıza olanak tanır. Bunlar, çalışma alanınızda veya global olarak tüm konuşmalar için bağlam ve tercihleri dahil etmenin kalıcı bir yoludur.",
+			"workflows": "İş akışları, bir konuşma için hazırlanmış bir şablondur. İş akışları, sık kullandığınız promptları tanımlamanıza olanak tanır ve bir hizmeti dağıtmak veya PR göndermek gibi tekrarlayan görevler boyunca baby Code'u yönlendirmek için bir dizi adım içerebilir. Bir iş akışını çağırmak için şunu yazın",
+			"workflowsInChat": "sohbette."
+		},
+		"sections": {
+			"globalRules": "Global Kurallar",
+			"workspaceRules": "Çalışma Alanı Kuralları",
+			"globalWorkflows": "Global İş Akışları",
+			"workspaceWorkflows": "Çalışma Alanı İş Akışları"
+		},
+		"validation": {
+			"invalidFileExtension": "Yalnızca .md, .txt veya uzantısız dosyalara izin verilir"
+		},
+		"placeholders": {
+			"workflowName": "iş-akışı-adı (.md, .txt veya uzantısız)",
+			"ruleName": "kural-adı (.md, .txt veya uzantısız)"
+		},
+		"newFile": {
+			"newWorkflowFile": "Yeni iş akışı dosyası...",
+			"newRuleFile": "Yeni kural dosyası..."
+		}
+	},
+	"taskTimeline": {
+		"tooltip": {
+			"clickToScroll": "{{messageType}} (#{{messageNumber}}) Görüntüle",
+			"messageTypes": {
+				"browser_action_launch": "tarayıcı başlatma",
+				"browser_action_result": "tarayıcı işlemi sonucu",
+				"browser_action": "tarayıcı eylemi",
+				"command_output": "komut çıktısı",
+				"completion_result": "tamamlama sonucu",
+				"checkpoint_saved": "kontrol noktası kaydedildi\n(sometimes can be \"ilerleme kaydedildi\" depending on context)",
+				"condense_context": "bağlamı özetle",
+				"error": "hata mesajı",
+				"command": "komut yürütme",
+				"followup": "devam sorusu",
+				"mcp_server_response": "MCP sunucu yanıtı",
+				"text": "YZ yanıtı",
+				"reasoning": "Yapay zeka muhakemesi",
+				"tool": "araç kullanımı",
+				"unknown": "bilinmeyen mesaj türü",
+				"use_mcp_server": "MCP sunucu kullanımı",
+				"user": "kullanıcı geri bildirimi"
+			}
+		}
+	},
+	"userFeedback": {
+		"editCancel": "İptal",
+		"send": "Gönder",
+		"restoreAndSend": "Geri Yükle ve Gönder"
+	},
+	"ideaSuggestionsBox": {
+		"newHere": "Burada yeni misin?",
+		"suggestionText": "Harika bir fikir için <suggestionButton>buraya tıkla</suggestionButton>, sonra <sendIcon /> öğesine dokun ve beni büyü yaparken izle!",
+		"ideas": {
+			"idea1": "Fare hareketlerine yanıt veren dönen, parlayan 3D küre yap. Uygulamanın tarayıcıda çalışmasını sağla.",
+			"idea2": "Bir Python yazılım geliştirici için portföy web sitesi oluştur",
+			"idea3": "Tarayıcıda finansal uygulama maket oluştur. Sonra çalışıp çalışmadığını test et",
+			"idea4": "Şu anda en iyi AI video üretim modellerini içeren bir dizin web sitesi oluştur",
+			"idea5": "Özel stil sayfaları dışa aktaran ve canlı önizleme gösteren CSS gradient üretici oluştur",
+			"idea6": "Fare üzerine geldiğinde dinamik içeriği güzelce ortaya çıkaran kartlar üret",
+			"idea7": "Fare hareketleriyle birlikte hareket eden sakinleştirici etkileşimli yıldız alanı oluştur"
+		}
+	}
+}

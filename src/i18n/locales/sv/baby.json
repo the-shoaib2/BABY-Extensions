@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "Inställningar importerades framgångsrikt."
+	},
+	"userFeedback": {
+		"message_update_failed": "Misslyckades med att uppdatera meddelande",
+		"no_checkpoint_found": "Ingen checkpoint hittades före detta meddelande",
+		"message_updated": "Meddelande uppdaterat"
+	},
+	"lowCreditWarning": {
+		"title": "Varning för låg kredit!",
+		"message": "Kontrollera om du kan fylla på med gratis krediter eller köpa fler!"
+	},
+	"notLoggedInError": "Kan inte slutföra begäran, se till att du är ansluten och inloggad med den valda leverantören.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "Ta bort",
+			"confirmDelete": "Är du säker på att du vill ta bort {{filename}}?",
+			"deleted": "Tog bort {{filename}}"
+		},
+		"errors": {
+			"noWorkspaceFound": "Ingen arbetsytemapp hittades",
+			"fileAlreadyExists": "Filen {{filename}} finns redan",
+			"failedToCreateRuleFile": "Misslyckades med att skapa regelfil.",
+			"failedToDeleteRuleFile": "Misslyckades med att ta bort regelfil."
+		},
+		"templates": {
+			"workflow": {
+				"description": "Arbetsflödesbeskrivning här...",
+				"stepsHeader": "## Steg",
+				"step1": "Steg 1",
+				"step2": "Steg 2"
+			},
+			"rule": {
+				"description": "Regelbeskrivning här...",
+				"guidelinesHeader": "## Riktlinjer",
+				"guideline1": "Riktlinje 1",
+				"guideline2": "Riktlinje 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "baby Code meddelandegenerator för kodkommittar aktiverad",
+		"gitNotFound": "⚠️ Git-arkiv hittades inte eller git är inte tillgängligt",
+		"gitInitError": "⚠️ Git initialiseringsfel: {{error}}",
+		"generating": "baby: Genererar commit-meddelande...",
+		"noChanges": "baby: Inga förändringar hittades att analysera",
+		"generated": "baby: Commit-meddelande genererat!",
+		"generationFailed": "baby: Misslyckades med att generera commit-meddelande: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: Genererar meddelande med ej iscensatta ändringar",
+		"providerRegistered": "baby: Meddelandeleverantör för incheckningar registrerad",
+		"activationFailed": "baby: Misslyckades med att aktivera meddelandegeneratorn: {{error}}"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"enabled": "$(sparkle) baby Autocomplete",
+			"warning": "$(warning) baby Autocomplete",
+			"disabled": "$(circle-slash) baby Autocomplete",
+			"tooltip": {
+				"disabled": "baby Code Autocomplete (inaktiverad)",
+				"basic": "baby Code Autocomplete",
+				"tokenError": "En giltig token måste anges för att använda automatisk komplettering",
+				"lastCompletion": "Senaste slutförande:",
+				"sessionTotal": "Sessionens totala kostnad:",
+				"model": "Modell:"
+			},
+			"cost": {
+				"zero": "0,00 kr",
+				"lessThanCent": "<0,01 kr"
+			}
+		},
+		"toggleMessage": "baby Autocomplete {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"analyzing": "Analyserar din kod...",
+			"generating": "Genererar föreslagna ändringar...",
+			"processing": "Bearbetar föreslagna ändringar...",
+			"showing": "Visar föreslagna ändringar...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: Snabb Uppgift",
+			"placeholder": "t.ex. 'omstrukturera den här funktionen för att göra den mer effektiv'"
+		},
+		"commands": {
+			"displaySuggestions": "Visa föreslagna redigeringar",
+			"generateSuggestions": "baby Code: Generera Föreslagna Ändringar",
+			"cancelSuggestions": "Avbryt föreslagna ändringar",
+			"applyCurrentSuggestion": "Tillämpa nuvarande förslag på ändring",
+			"applyAllSuggestions": "Tillämpa Alla Föreslagna Ändringar",
+			"category": "baby Code",
+			"promptCodeSuggestion": "Snabb uppgift"
+		},
+		"codeAction": {
+			"title": "baby Code: Föreslagna ändringar"
+		},
+		"chatParticipant": {
+			"name": "Agent",
+			"fullName": "baby Code Agent",
+			"description": "Jag kan hjälpa dig med snabba uppgifter och föreslagna ändringar."
+		},
+		"messages": {
+			"provideCodeSuggestions": "Ger kodförslag..."
+		}
+	}
+}

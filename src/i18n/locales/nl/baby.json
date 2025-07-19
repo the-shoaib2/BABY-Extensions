@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "Instellingen succesvol geïmporteerd."
+	},
+	"userFeedback": {
+		"message_update_failed": "Bijwerken van bericht mislukt",
+		"no_checkpoint_found": "Geen checkpoint gevonden voor dit bericht",
+		"message_updated": "Bericht succesvol bijgewerkt"
+	},
+	"lowCreditWarning": {
+		"title": "Waarschuwing: laag krediet!",
+		"message": "Controleer of je kunt opwaarderen met gratis credits of meer kunt kopen!"
+	},
+	"notLoggedInError": "Kan verzoek niet voltooien, zorg ervoor dat je verbonden bent en ingelogd met de geselecteerde provider.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "Verwijderen",
+			"confirmDelete": "Weet je zeker dat je {{filename}} wilt verwijderen?",
+			"deleted": "{{filename}} verwijderd"
+		},
+		"errors": {
+			"noWorkspaceFound": "Geen werkruimte map gevonden",
+			"fileAlreadyExists": "Bestand {{filename}} bestaat al",
+			"failedToCreateRuleFile": "Kon regelbestand niet aanmaken.",
+			"failedToDeleteRuleFile": "Kon regelbestand niet verwijderen."
+		},
+		"templates": {
+			"workflow": {
+				"description": "Workflow beschrijving hier...",
+				"stepsHeader": "## Stappen",
+				"step1": "Stap 1",
+				"step2": "Stap 2"
+			},
+			"rule": {
+				"description": "Regel beschrijving hier...",
+				"guidelinesHeader": "## Richtlijnen",
+				"guideline1": "Richtlijn 1",
+				"guideline2": "Richtlijn 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "baby Code commit bericht generator geactiveerd",
+		"gitNotFound": "⚠️ Git repository niet gevonden of git niet beschikbaar",
+		"gitInitError": "⚠️ Git-initialisatiefout: {{error}}",
+		"generating": "baby: Commitbericht genereren...",
+		"noChanges": "baby: Geen wijzigingen gevonden om te analyseren",
+		"generated": "baby: Commitbericht gegenereerd!",
+		"generationFailed": "baby: Mislukt bij het genereren van een commit-bericht: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: Bericht genereren met niet-gecommitteerde wijzigingen",
+		"activationFailed": "baby: Niet gelukt berichtengenerator te activeren: {{error}}",
+		"providerRegistered": "baby: Berichtprovider voor commits geregistreerd"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"enabled": "$(sparkle) baby Automatisch aanvullen",
+			"warning": "$(warning) baby Automatisch aanvullen",
+			"tooltip": {
+				"basic": "baby Code Automatisch aanvullen",
+				"tokenError": "Een geldige token moet ingesteld worden om automatisch aanvullen te gebruiken",
+				"disabled": "baby Code Automatisch aanvullen (uitgeschakeld)",
+				"lastCompletion": "Laatste voltooiing:",
+				"sessionTotal": "Totale sessiekosten:",
+				"model": "Model:"
+			},
+			"disabled": "$(circle-slash) baby Automatisch aanvullen",
+			"cost": {
+				"zero": "€ 0,00",
+				"lessThanCent": "<€0,01"
+			}
+		},
+		"toggleMessage": "baby Automatisch aanvullen {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"analyzing": "Je code wordt geanalyseerd...",
+			"generating": "Suggesties voor bewerkingen genereren...",
+			"showing": "Suggesties voor bewerkingen worden weergegeven...",
+			"processing": "Suggesties voor bewerkingen verwerken...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: Snelle Taak",
+			"placeholder": "bijv. 'herstructureer deze functie om efficiënter te zijn'"
+		},
+		"commands": {
+			"displaySuggestions": "Toon voorgestelde aanpassingen",
+			"generateSuggestions": "baby Code: Genereer Voorgestelde Aanpassingen",
+			"cancelSuggestions": "Voorgestelde bewerkingen annuleren",
+			"category": "baby Code",
+			"applyAllSuggestions": "Pas alle voorgestelde wijzigingen toe",
+			"applyCurrentSuggestion": "Huidige Voorgestelde Bewerking Toepassen",
+			"promptCodeSuggestion": "Prompte Snelle Taak"
+		},
+		"codeAction": {
+			"title": "baby Code: Voorgestelde Bewerkingen"
+		},
+		"chatParticipant": {
+			"name": "Agent",
+			"fullName": "baby Code Agent",
+			"description": "Ik kan je helpen met snelle taken en voorgestelde bewerkingen."
+		},
+		"messages": {
+			"provideCodeSuggestions": "Code suggesties worden aangeboden..."
+		}
+	}
+}

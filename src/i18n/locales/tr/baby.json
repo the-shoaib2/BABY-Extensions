@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "Ayarlar başarıyla içe aktarıldı."
+	},
+	"userFeedback": {
+		"message_update_failed": "Mesaj güncellenemedi",
+		"no_checkpoint_found": "Bu mesajdan önce kontrol noktası bulunamadı",
+		"message_updated": "Mesaj güncellendi"
+	},
+	"lowCreditWarning": {
+		"title": "Düşük Kredi Uyarısı!",
+		"message": "Ücretsiz kredilerle yükleme yapabilir veya daha fazla satın alabilir misiniz kontrol edin!"
+	},
+	"notLoggedInError": "İstek tamamlanamıyor, seçili sağlayıcıya bağlı olduğundan ve oturum açtığından emin ol.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "Sil",
+			"confirmDelete": "{{filename}} dosyasını silmek istediğinizden emin misiniz?",
+			"deleted": "{{filename}} silindi"
+		},
+		"errors": {
+			"noWorkspaceFound": "Çalışma alanı klasörü bulunamadı",
+			"fileAlreadyExists": "{{filename}} dosyası zaten mevcut",
+			"failedToCreateRuleFile": "Kural dosyası oluşturulamadı.",
+			"failedToDeleteRuleFile": "Kural dosyası silinemedi."
+		},
+		"templates": {
+			"workflow": {
+				"description": "İş akışı açıklaması buraya...",
+				"stepsHeader": "## Adımlar",
+				"step1": "Adım 1",
+				"step2": "Adım 2"
+			},
+			"rule": {
+				"description": "Kural açıklaması buraya...",
+				"guidelinesHeader": "## Yönergeler",
+				"guideline1": "Yönerge 1",
+				"guideline2": "Yönerge 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "baby Code taahhüt mesajı oluşturucu etkinleştirildi",
+		"gitNotFound": "⚠️ Git deposu bulunamadı veya git kullanılabilir değil",
+		"gitInitError": "⚠️ Git başlatma hatası: {{error}}",
+		"generating": "baby: İşlem mesajı oluşturuluyor...",
+		"noChanges": "baby: Analiz edilecek değişiklik bulunamadı",
+		"generated": "baby: İşleme mesajı oluşturuldu!",
+		"generationFailed": "baby: Taahhüt mesajı oluşturulamadı: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: Evrelenmemiş değişiklikleri kullanarak mesaj oluşturuluyor",
+		"providerRegistered": "baby: İşleme mesaj sağlayıcısı kaydedildi",
+		"activationFailed": "baby: Mesaj oluşturucu etkinleştirilemedi: {{error}}"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"enabled": "$(sparkle) baby Otomatik Tamamlama",
+			"disabled": "$(circle-slash) baby Otomatik Tamamlama",
+			"tooltip": {
+				"basic": "baby Code Otomatik Tamamlama",
+				"disabled": "baby Code Otomatik Tamamlama (devre dışı)",
+				"tokenError": "Otomatik tamamlama özelliğini kullanmak için geçerli bir belirteç ayarlanmalıdır",
+				"sessionTotal": "Oturum toplam maliyeti:",
+				"lastCompletion": "Son tamamlama:",
+				"model": "Model:"
+			},
+			"warning": "$(warning) baby Otomatik Tamamlama",
+			"cost": {
+				"zero": "0,00 ₺",
+				"lessThanCent": "<0,01$"
+			}
+		},
+		"toggleMessage": "baby Otomatik Tamamlama {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"analyzing": "Kodunuz analiz ediliyor...",
+			"generating": "Düzenleme önerileri oluşturuluyor...",
+			"processing": "Önerilen düzeltmeler işleniyor...",
+			"showing": "Önerilen düzenlemeler görüntüleniyor...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: Hızlı Görev",
+			"placeholder": "örneğin, 'bu fonksiyonu daha verimli olacak şekilde yeniden düzenleyin'"
+		},
+		"commands": {
+			"generateSuggestions": "baby Code: Önerilen Düzenlemeleri Oluştur",
+			"displaySuggestions": "Önerilen Düzenlemeleri Göster",
+			"cancelSuggestions": "Önerilen Düzenlemeleri İptal Et",
+			"applyCurrentSuggestion": "Mevcut Önerilen Düzenlemeyi Uygula",
+			"category": "baby Code",
+			"applyAllSuggestions": "Önerilen Düzenlemelerin Tümünü Uygula",
+			"promptCodeSuggestion": "Hızlı Görev İsteği"
+		},
+		"chatParticipant": {
+			"fullName": "baby Code Ajanı",
+			"name": "Temsilci",
+			"description": "Hızlı görevler ve önerilen düzenlemeler konusunda size yardımcı olabilirim."
+		},
+		"codeAction": {
+			"title": "baby Code: Önerilen Düzenlemeler"
+		},
+		"messages": {
+			"provideCodeSuggestions": "Kod önerileri sunuluyor..."
+		}
+	}
+}

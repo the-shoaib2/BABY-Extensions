@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "Nastavení byla úspěšně importována."
+	},
+	"userFeedback": {
+		"message_update_failed": "Aktualizace zprávy selhala",
+		"no_checkpoint_found": "Před touto zprávou nebyl nalezen žádný checkpoint",
+		"message_updated": "Zpráva byla úspěšně aktualizována"
+	},
+	"lowCreditWarning": {
+		"title": "Varování o nízkém kreditu!",
+		"message": "Zkontroluj, zda můžeš doplnit bezplatné kredity nebo si koupit další!"
+	},
+	"notLoggedInError": "Požadavek nelze dokončit, ujisti se, že jsi připojen a přihlášen u vybraného poskytovatele.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "Smazat",
+			"confirmDelete": "Jsi si jistý, že chceš smazat {{filename}}?",
+			"deleted": "Smazáno {{filename}}"
+		},
+		"errors": {
+			"noWorkspaceFound": "Nebyla nalezena složka pracovního prostoru",
+			"fileAlreadyExists": "Soubor {{filename}} již existuje",
+			"failedToCreateRuleFile": "Vytvoření souboru pravidla selhalo.",
+			"failedToDeleteRuleFile": "Smazání souboru pravidla selhalo."
+		},
+		"templates": {
+			"workflow": {
+				"description": "Popis pracovního postupu zde...",
+				"stepsHeader": "## Kroky",
+				"step1": "Krok 1",
+				"step2": "Krok 2"
+			},
+			"rule": {
+				"description": "Popis pravidla zde...",
+				"guidelinesHeader": "## Pokyny",
+				"guideline1": "Pokyn 1",
+				"guideline2": "Pokyn 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "Generátor zpráv pro commit baby Code aktivován",
+		"gitNotFound": "⚠️ Git repozitář nebyl nalezen nebo git není dostupný",
+		"gitInitError": "⚠️ Chyba inicializace Gitu: {{error}}",
+		"generating": "baby: Generuji zprávu commitu...",
+		"noChanges": "baby: Nenalezeny žádné změny k analýze",
+		"generated": "baby: Zpráva byla vygenerována!",
+		"generationFailed": "baby: Nepodařilo se vygenerovat zprávu commitu: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: Generování zprávy s použitím nenapojených změn",
+		"activationFailed": "baby: Aktivace generátoru zpráv se nezdařila: {{error}}",
+		"providerRegistered": "baby: Poskytovatel zpráv commitů zaregistrován"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"enabled": "$(sparkle) baby Automatické dokončování",
+			"disabled": "$(circle-slash) baby Automatické dokončování",
+			"tooltip": {
+				"tokenError": "Pro použití automatického dokončování musí být nastaven platný token",
+				"basic": "baby Code Automatické dokončování",
+				"lastCompletion": "Poslední dokončení:",
+				"model": "Model:",
+				"sessionTotal": "Celkové náklady na relaci:",
+				"disabled": "baby Code Automatické dokončování (deaktivováno)"
+			},
+			"warning": "$(warning) baby Automatické dokončování",
+			"cost": {
+				"zero": "0,00 Kč",
+				"lessThanCent": "<0,01 $"
+			}
+		},
+		"toggleMessage": "baby Automatické dokončování {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"generating": "Generuji navrhované úpravy...",
+			"analyzing": "Analyzuji váš kód...",
+			"processing": "Zpracování navržených úprav...",
+			"showing": "Zobrazuji navrhované úpravy...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: Rychlý úkol",
+			"placeholder": "např. \"přepracovat tuto funkci, aby byla efektivnější\""
+		},
+		"commands": {
+			"generateSuggestions": "baby Code: Generování navrhovaných úprav",
+			"applyCurrentSuggestion": "Použít aktuální navrhovanou úpravu",
+			"displaySuggestions": "Zobrazit navrhované úpravy",
+			"cancelSuggestions": "Zrušit navrhované úpravy",
+			"applyAllSuggestions": "Použít všechny navrhované úpravy",
+			"promptCodeSuggestion": "Rychlý úkol",
+			"category": "baby Code"
+		},
+		"codeAction": {
+			"title": "baby Code: Navrhované úpravy"
+		},
+		"chatParticipant": {
+			"name": "Agent",
+			"fullName": "baby Code Agent",
+			"description": "Mohu vám pomoci s rychlými úkoly a navrženými úpravami."
+		},
+		"messages": {
+			"provideCodeSuggestions": "Poskytuji návrhy kódu..."
+		}
+	}
+}

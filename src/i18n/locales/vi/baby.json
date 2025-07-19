@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "Cài đặt đã được nhập thành công."
+	},
+	"userFeedback": {
+		"message_update_failed": "Không thể cập nhật tin nhắn",
+		"no_checkpoint_found": "Không tìm thấy điểm kiểm tra trước tin nhắn này",
+		"message_updated": "Tin nhắn đã được cập nhật"
+	},
+	"lowCreditWarning": {
+		"title": "Cảnh Báo Tín Dụng Thấp!",
+		"message": "Kiểm tra xem bạn có thể nạp thêm tín dụng miễn phí hoặc mua thêm không!"
+	},
+	"notLoggedInError": "Không thể hoàn thành yêu cầu, hãy đảm bảo bạn đã kết nối và đăng nhập với nhà cung cấp đã chọn.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "Xóa",
+			"confirmDelete": "Bạn có chắc chắn muốn xóa {{filename}} không?",
+			"deleted": "Đã xóa {{filename}}"
+		},
+		"errors": {
+			"noWorkspaceFound": "Không tìm thấy thư mục workspace",
+			"fileAlreadyExists": "Tệp {{filename}} đã tồn tại",
+			"failedToCreateRuleFile": "Không thể tạo tệp quy tắc.",
+			"failedToDeleteRuleFile": "Không thể xóa tệp quy tắc."
+		},
+		"templates": {
+			"workflow": {
+				"description": "Mô tả quy trình làm việc ở đây...",
+				"stepsHeader": "## Các bước",
+				"step1": "Bước 1",
+				"step2": "Bước 2"
+			},
+			"rule": {
+				"description": "Mô tả quy tắc ở đây...",
+				"guidelinesHeader": "## Hướng dẫn",
+				"guideline1": "Hướng dẫn 1",
+				"guideline2": "Hướng dẫn 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "Trình tạo thông điệp commit baby Code đã được kích hoạt",
+		"gitNotFound": "⚠️ Không tìm thấy kho lưu trữ Git hoặc git không khả dụng",
+		"gitInitError": "⚠️ Lỗi khởi tạo Git: {{error}}",
+		"generating": "baby: Đang tạo tin nhắn commit...",
+		"noChanges": "baby: Không tìm thấy thay đổi để phân tích",
+		"generated": "baby: Đã tạo thông điệp commit!",
+		"generationFailed": "baby: Không thể tạo thông điệp commit: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: Tạo tin nhắn sử dụng các thay đổi chưa được đưa vào dàn dựng",
+		"activationFailed": "baby: Không thể kích hoạt trình tạo tin nhắn: {{error}}",
+		"providerRegistered": "baby: Đã đăng ký nhà cung cấp thông điệp commit"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"enabled": "$(sparkle) baby Tự động hoàn thành",
+			"disabled": "$(circle-slash) baby Tự động hoàn thành",
+			"warning": "$(warning) baby Tự động hoàn thành",
+			"tooltip": {
+				"disabled": "Tự động hoàn thành baby Code (đã tắt)",
+				"basic": "Tự động hoàn thiện baby Code",
+				"tokenError": "Phải thiết lập một token hợp lệ để sử dụng tính năng tự động hoàn thành",
+				"lastCompletion": "Lượt hoàn thành cuối cùng:",
+				"model": "Mô hình:",
+				"sessionTotal": "Tổng chi phí phiên:"
+			},
+			"cost": {
+				"zero": "0₫",
+				"lessThanCent": "<$0,01"
+			}
+		},
+		"toggleMessage": "baby Tự động hoàn thành {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"generating": "Đang tạo đề xuất chỉnh sửa...",
+			"processing": "Đang xử lý các đề xuất chỉnh sửa...",
+			"analyzing": "Đang phân tích mã của bạn...",
+			"showing": "Đang hiển thị các sửa đổi được đề xuất...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: Nhiệm Vụ Nhanh",
+			"placeholder": "ví dụ, 'cấu trúc lại hàm này để hiệu quả hơn'"
+		},
+		"commands": {
+			"generateSuggestions": "baby Code: Tạo Gợi Ý Chỉnh Sửa",
+			"displaySuggestions": "Hiển thị đề xuất chỉnh sửa",
+			"cancelSuggestions": "Hủy Đề Xuất Chỉnh Sửa",
+			"applyCurrentSuggestion": "Áp dụng chỉnh sửa đề xuất hiện tại",
+			"promptCodeSuggestion": "Công việc Nhanh từ Lời nhắc",
+			"applyAllSuggestions": "Áp dụng Tất cả Chỉnh sửa Được Đề xuất",
+			"category": "baby Code"
+		},
+		"codeAction": {
+			"title": "baby Code: Gợi ý chỉnh sửa"
+		},
+		"chatParticipant": {
+			"description": "Tôi có thể giúp bạn với các tác vụ nhanh và các chỉnh sửa được đề xuất.",
+			"fullName": "baby Code Đại lý",
+			"name": "Đại lý"
+		},
+		"messages": {
+			"provideCodeSuggestions": "Đang cung cấp gợi ý mã..."
+		}
+	}
+}

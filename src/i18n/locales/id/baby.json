@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "Pengaturan berhasil diimpor."
+	},
+	"userFeedback": {
+		"message_update_failed": "Gagal memperbarui pesan",
+		"no_checkpoint_found": "Tidak ditemukan checkpoint sebelum pesan ini",
+		"message_updated": "Pesan berhasil diperbarui"
+	},
+	"lowCreditWarning": {
+		"title": "Peringatan Kredit Rendah!",
+		"message": "Periksa apakah kamu bisa mengisi ulang dengan kredit gratis atau beli lebih banyak!"
+	},
+	"notLoggedInError": "Tidak dapat menyelesaikan permintaan, pastikan kamu terhubung dan masuk dengan penyedia yang dipilih.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "Hapus",
+			"confirmDelete": "Apakah kamu yakin ingin menghapus {{filename}}?",
+			"deleted": "{{filename}} telah dihapus"
+		},
+		"errors": {
+			"noWorkspaceFound": "Folder workspace tidak ditemukan",
+			"fileAlreadyExists": "File {{filename}} sudah ada",
+			"failedToCreateRuleFile": "Gagal membuat file aturan.",
+			"failedToDeleteRuleFile": "Gagal menghapus file aturan."
+		},
+		"templates": {
+			"workflow": {
+				"description": "Deskripsi alur kerja di sini...",
+				"stepsHeader": "## Langkah-langkah",
+				"step1": "Langkah 1",
+				"step2": "Langkah 2"
+			},
+			"rule": {
+				"description": "Deskripsi aturan di sini...",
+				"guidelinesHeader": "## Pedoman",
+				"guideline1": "Pedoman 1",
+				"guideline2": "Pedoman 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "Generator pesan commit baby Code diaktifkan",
+		"gitNotFound": "⚠️ Repositori Git tidak ditemukan atau git tidak tersedia",
+		"gitInitError": "⚠️ Kesalahan inisialisasi Git: {{error}}",
+		"generating": "baby: Menghasilkan pesan commit...",
+		"noChanges": "baby: Tidak ada perubahan yang ditemukan untuk dianalisis",
+		"generated": "baby: Pesan commit telah dibuat!",
+		"generationFailed": "baby: Gagal menghasilkan pesan commit: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: Membuat pesan menggunakan perubahan yang belum di-stage",
+		"activationFailed": "baby: Gagal mengaktifkan pembangkit pesan: {{error}}",
+		"providerRegistered": "baby: Penyedia pesan commit telah terdaftar"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"disabled": "$(circle-slash) baby Autocomplete",
+			"enabled": "$(sparkle) baby Autocomplete",
+			"tooltip": {
+				"basic": "baby Code Autocomplete",
+				"disabled": "baby Code Autocomplete (dinonaktifkan)",
+				"tokenError": "Token yang valid harus ditetapkan untuk menggunakan autocomplete",
+				"lastCompletion": "Penyelesaian terakhir:",
+				"sessionTotal": "Biaya total sesi:",
+				"model": "Model:"
+			},
+			"warning": "$(warning) baby Autocomplete",
+			"cost": {
+				"zero": "Rp0,00",
+				"lessThanCent": "<Rp0,01"
+			}
+		},
+		"toggleMessage": "baby Autocomplete {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"analyzing": "Menganalisis kode Anda...",
+			"generating": "Membuat saran pengeditan...",
+			"processing": "Memproses saran pengeditan...",
+			"showing": "Menampilkan saran pengeditan...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: Tugas Cepat",
+			"placeholder": "misalnya, 'refaktor fungsi ini agar lebih efisien'"
+		},
+		"commands": {
+			"cancelSuggestions": "Batalkan Saran Pengeditan",
+			"applyCurrentSuggestion": "Terapkan Saran Pengeditan Saat Ini",
+			"generateSuggestions": "baby Code: Hasilkan Saran Penyuntingan",
+			"applyAllSuggestions": "Terapkan Semua Suntingan yang Disarankan",
+			"displaySuggestions": "Tampilkan Saran Pengeditan",
+			"promptCodeSuggestion": "Tugas Cepat Prompt",
+			"category": "baby Code"
+		},
+		"codeAction": {
+			"title": "baby Code: Saran Penyuntingan"
+		},
+		"chatParticipant": {
+			"fullName": "baby Code Agen",
+			"name": "Agen",
+			"description": "Saya dapat membantu Anda dengan tugas cepat dan saran pengeditan."
+		},
+		"messages": {
+			"provideCodeSuggestions": "Memberikan saran kode..."
+		}
+	}
+}

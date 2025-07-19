@@ -1,0 +1,14 @@
+{
+	"title": "Λογαριασμός",
+	"profilePicture": "Εικόνα προφίλ",
+	"logOut": "Αποσύνδεση",
+	"testApiAuthentication": "Δοκιμή Ταυτοποίησης API",
+	"signIn": "Σύνδεση στο baby Code Cloud",
+	"connect": "Σύνδεση",
+	"cloudBenefitsTitle": "Σύνδεση στο baby Code Cloud",
+	"cloudBenefitsSubtitle": "Συγχρονίστε τα prompts και την τηλεμετρία σας για να ενεργοποιήσετε:",
+	"cloudBenefitHistory": "Online ιστορικό εργασιών",
+	"cloudBenefitSharing": "Λειτουργίες κοινής χρήσης και συνεργασίας",
+	"cloudBenefitMetrics": "Μετρήσεις χρήσης βασισμένες σε εργασίες, tokens και κόστη",
+	"visitCloudWebsite": "Επισκεφτείτε το baby Code Cloud"
+}

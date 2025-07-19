@@ -1,0 +1,134 @@
+{
+	"welcome": {
+		"greeting": "Witaj w baby Code!",
+		"introText1": "baby Code to darmowy, otwartoźródłowy agent kodowania AI.",
+		"introText2": "Współpracuje z najnowszymi modelami AI, takimi jak Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1 i ponad 450 innymi.",
+		"introText3": "Stwórz darmowe konto i otrzymaj tokeny o wartości $20 do wykorzystania z dowolnym modelem AI.",
+		"ctaButton": "Stwórz darmowe konto",
+		"manualModeButton": "Użyj własnego klucza API",
+		"alreadySignedUp": "Już zarejestrowany?",
+		"loginText": "Zaloguj się tutaj"
+	},
+	"lowCreditWarning": {
+		"addCredit": "Dodaj kredyt",
+		"lowBalance": "Twój stan konta baby Code jest niski"
+	},
+	"notifications": {
+		"toolRequest": "Żądanie narzędzia oczekuje na zatwierdzenie",
+		"browserAction": "Akcja przeglądarki oczekuje na zatwierdzenie",
+		"command": "Polecenie oczekuje na zatwierdzenie"
+	},
+	"settings": {
+		"sections": {
+			"mcp": "Serwery MCP"
+		},
+		"provider": {
+			"account": "Konto baby Code",
+			"apiKey": "Klucz API baby Code",
+			"login": "Zaloguj się do baby Code",
+			"logout": "Wyloguj się z baby Code"
+		},
+		"contextManagement": {
+			"allowVeryLargeReads": {
+				"label": "Zezwól na odczyt bardzo dużych plików",
+				"description": "Gdy włączone, baby Code będzie wykonywać odczyty bardzo dużych plików lub wyjść MCP, nawet jeśli istnieje duże prawdopodobieństwo przepełnienia okna kontekstu (rozmiar zawartości >80% okna kontekstu)."
+			}
+		},
+		"systemNotifications": {
+			"label": "Włącz powiadomienia systemowe",
+			"description": "Gdy włączone, baby Code będzie wysyłać powiadomienia systemowe o ważnych wydarzeniach, takich jak zakończenie zadania lub błędy.",
+			"testButton": "Testuj powiadomienie",
+			"testTitle": "baby Code",
+			"testMessage": "To jest testowe powiadomienie z baby Code."
+		}
+	},
+	"chat": {
+		"condense": {
+			"wantsToCondense": "baby Code chce skondensować Twoją rozmowę",
+			"condenseConversation": "Skondensuj Rozmowę"
+		}
+	},
+	"newTaskPreview": {
+		"task": "Zadanie"
+	},
+	"profile": {
+		"title": "Profil",
+		"dashboard": "Panel kontrolny",
+		"logOut": "Wyloguj się",
+		"currentBalance": "AKTUALNY STAN KONTA",
+		"loading": "Ładowanie..."
+	},
+	"docs": "Dokumentacja",
+	"rules": {
+		"tooltip": "Zarządzaj Regułami i Przepływami Pracy baby Code",
+		"ariaLabel": "Reguły baby Code",
+		"tabs": {
+			"rules": "Reguły",
+			"workflows": "Przepływy Pracy"
+		},
+		"description": {
+			"rules": "Reguły pozwalają dostarczyć baby Code instrukcje, których powinien przestrzegać we wszystkich trybach i dla wszystkich promptów. To trwały sposób dołączania kontekstu i preferencji dla wszystkich rozmów w twoim obszarze roboczym lub globalnie.",
+			"workflows": "Przepływy pracy to przygotowany szablon dla rozmowy. Przepływy pracy pozwalają zdefiniować prompty, których często używasz, i mogą zawierać serię kroków, aby poprowadzić baby Code przez powtarzalne zadania, takie jak wdrażanie usługi lub przesyłanie PR. Aby wywołać przepływ pracy, wpisz",
+			"workflowsInChat": "w czacie."
+		},
+		"sections": {
+			"globalRules": "Reguły Globalne",
+			"workspaceRules": "Reguły Obszaru Roboczego",
+			"globalWorkflows": "Przepływy Pracy Globalne",
+			"workspaceWorkflows": "Przepływy Pracy Obszaru Roboczego"
+		},
+		"validation": {
+			"invalidFileExtension": "Dozwolone są tylko rozszerzenia .md, .txt lub brak rozszerzenia"
+		},
+		"placeholders": {
+			"workflowName": "nazwa-przepływu-pracy (.md, .txt lub bez rozszerzenia)",
+			"ruleName": "nazwa-reguły (.md, .txt lub bez rozszerzenia)"
+		},
+		"newFile": {
+			"newWorkflowFile": "Nowy plik przepływu pracy...",
+			"newRuleFile": "Nowy plik reguły..."
+		}
+	},
+	"taskTimeline": {
+		"tooltip": {
+			"clickToScroll": "Wyświetl {{messageType}} (nr {{messageNumber}})",
+			"messageTypes": {
+				"browser_action_result": "wynik działania przeglądarki",
+				"browser_action": "akcja przeglądarki",
+				"checkpoint_saved": "punkt kontrolny zapisany",
+				"browser_action_launch": "uruchomienie przeglądarki",
+				"command": "wykonanie polecenia",
+				"command_output": "wynik polecenia",
+				"completion_result": "wynik wykonania",
+				"condense_context": "skondensuj kontekst",
+				"followup": "pytanie uzupełniające",
+				"mcp_server_response": "Odpowiedź serwera MCP",
+				"reasoning": "Rozumowanie AI",
+				"error": "komunikat o błędzie",
+				"unknown": "nieznany typ wiadomości",
+				"text": "Odpowiedź AI",
+				"tool": "użycie narzędzi",
+				"use_mcp_server": "Użycie serwera MCP",
+				"user": "opinia użytkownika"
+			}
+		}
+	},
+	"userFeedback": {
+		"editCancel": "Anuluj",
+		"send": "Wyślij",
+		"restoreAndSend": "Przywróć i Wyślij"
+	},
+	"ideaSuggestionsBox": {
+		"newHere": "Nowy tutaj?",
+		"suggestionText": "<suggestionButton>Kliknij tutaj</suggestionButton> dla fajnego pomysłu, następnie dotknij <sendIcon /> i zobacz, jak robię magię!",
+		"ideas": {
+			"idea1": "Stwórz obracającą się, świecącą kulę 3D, która reaguje na ruchy myszy. Spraw, aby aplikacja działała w przeglądarce.",
+			"idea2": "Stwórz stronę portfolio dla programisty Python",
+			"idea3": "Stwórz makietę aplikacji finansowej w przeglądarce. Następnie sprawdź, czy działa",
+			"idea4": "Stwórz stronę katalogową zawierającą najlepsze obecnie modele generowania wideo AI",
+			"idea5": "Stwórz generator gradientów CSS, który eksportuje niestandardowe arkusze stylów i pokazuje podgląd na żywo",
+			"idea6": "Wygeneruj karty, które pięknie ujawniają dynamiczną zawartość po najechaniu myszą",
+			"idea7": "Stwórz uspokajające interaktywne pole gwiazd, które porusza się wraz z gestami myszy"
+		}
+	}
+}

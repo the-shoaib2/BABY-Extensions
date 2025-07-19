@@ -1,0 +1,111 @@
+{
+	"info": {
+		"settings_imported": "تم استيراد الإعدادات بنجاح."
+	},
+	"userFeedback": {
+		"message_update_failed": "فشل تحديث الرسالة",
+		"no_checkpoint_found": "ما فيه نقطة حفظ قبل هذي الرسالة",
+		"message_updated": "تم تحديث الرسالة بنجاح"
+	},
+	"lowCreditWarning": {
+		"title": "تنبيه: الرصيد منخفض!",
+		"message": "تحقق إذا تقدر تشحن برصيد مجاني أو تشتري رصيد إضافي!"
+	},
+	"notLoggedInError": "لا يمكن إكمال الطلب، تأكد من أنك متصل ومسجل الدخول باستخدام المزود المحدد.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "احذف",
+			"confirmDelete": "متأكد إنك تبي تحذف {{filename}}؟",
+			"deleted": "تم حذف {{filename}}"
+		},
+		"errors": {
+			"noWorkspaceFound": "ما تم العثور على مجلد مشروع",
+			"fileAlreadyExists": "الملف {{filename}} موجود مسبقًا",
+			"failedToCreateRuleFile": "فشل إنشاء ملف القاعدة.",
+			"failedToDeleteRuleFile": "فشل حذف ملف القاعدة."
+		},
+		"templates": {
+			"workflow": {
+				"description": "وصف سير العمل هنا...",
+				"stepsHeader": "## الخطوات",
+				"step1": "الخطوة 1",
+				"step2": "الخطوة 2"
+			},
+			"rule": {
+				"description": "وصف القاعدة هنا...",
+				"guidelinesHeader": "## الإرشادات",
+				"guideline1": "إرشاد 1",
+				"guideline2": "إرشاد 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "تم تفعيل منشئ رسائل التزام baby Code",
+		"gitNotFound": "⚠️ مستودع Git غير موجود أو Git غير متاح",
+		"gitInitError": "⚠️ خطأ في تهيئة Git: {{error}}",
+		"generating": "baby: جارٍ إنشاء رسالة الالتزام...",
+		"noChanges": "baby: لم يتم العثور على تغييرات للتحليل",
+		"generated": "baby: تم إنشاء رسالة الالتزام!",
+		"generationFailed": "baby: فشل في إنشاء رسالة الالتزام: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: إنشاء رسالة باستخدام التغييرات غير المرحلة",
+		"analyzingChanges": "baby: جاري تحليل التعديلات الجاهزة...",
+		"noStagedChangesRepo": "baby: ما فيه تعديلات مضافة في مستودع git",
+		"noStagedChanges": "baby: ما فيه تعديلات مضافة لتحليلها",
+		"tokenRequired": "يتطلب توليد الرسالة رمز baby Code",
+		"activationFailed": "baby: فشل تفعيل مولّد الرسائل: {{error}}",
+		"providerRegistered": "baby: تم تسجيل موفر رسائل الاعتماد"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"tooltip": {
+				"basic": "baby Code الإكمال التلقائي",
+				"disabled": "إكمال تلقائي لـ baby Code (معطل)",
+				"sessionTotal": "التكلفة الإجمالية للجلسة:",
+				"tokenError": "يجب تعيين رمز صالح لاستخدام الإكمال التلقائي",
+				"lastCompletion": "الإكمال الأخير:",
+				"model": "النموذج:"
+			},
+			"disabled": "$(circle-slash) baby إكمال تلقائي",
+			"warning": "$(warning) baby إكمال تلقائي",
+			"enabled": "$(sparkle) baby إكمال تلقائي",
+			"cost": {
+				"zero": "0.00 دولار",
+				"lessThanCent": "<$0.01"
+			}
+		},
+		"toggleMessage": "baby إكمال تلقائي {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"analyzing": "جارِ تحليل الكود الخاص بك...",
+			"showing": "عرض التعديلات المقترحة...",
+			"generating": "جاري توليد التعديلات المقترحة...",
+			"processing": "جارِ معالجة التعديلات المقترحة...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: مهمة سريعة",
+			"placeholder": "مثلاً، 'أعد هيكلة هذه الدالة لتكون أكثر كفاءة'"
+		},
+		"commands": {
+			"displaySuggestions": "عرض التعديلات المقترحة",
+			"generateSuggestions": "baby Code: توليد تعديلات مقترحة",
+			"applyCurrentSuggestion": "تطبيق التعديل المُقترح الحالي",
+			"cancelSuggestions": "إلغاء التعديلات المقترحة",
+			"promptCodeSuggestion": "مهمة سريعة",
+			"applyAllSuggestions": "تطبيق كافة التعديلات المقترحة",
+			"category": "baby Code"
+		},
+		"codeAction": {
+			"title": "baby Code: التعديلات المقترحة"
+		},
+		"chatParticipant": {
+			"fullName": "baby Code وكيل",
+			"description": "يمكنني مساعدتك بالمهام السريعة والتعديلات المقترحة.",
+			"name": "وكيل"
+		},
+		"messages": {
+			"provideCodeSuggestions": "جارٍ تقديم اقتراحات الرمز..."
+		}
+	}
+}

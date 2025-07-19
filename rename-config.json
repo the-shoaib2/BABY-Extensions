@@ -1,0 +1,112 @@
+{
+	"renameSettings": {
+		"newName": "BABY",
+		"newNameLower": "baby",
+		"newNameUpper": "BABY",
+		"newNameCamel": "bABY",
+		"newNameKebab": "baby",
+		"newNameSnake": "baby",
+		"newNameDot": "baby",
+		"newNameSlug": "baby",
+		"newDisplayName": "BABY",
+		"newDescription": "Open Source AI coding assistant for planning, building, and fixing code.",
+		"newPublisher": "baby",
+		"newHomepage": "https://baby.dev",
+		"newRepository": "https://github.com/BABY-Org/baby",
+		"newKeywords": [
+			"cline",
+			"claude",
+			"dev",
+			"mcp",
+			"openrouter",
+			"coding",
+			"agent",
+			"autonomous",
+			"chatgpt",
+			"sonnet",
+			"ai",
+			"llama",
+			"BABY",
+			"baby",
+			"roocode"
+		]
+	},
+	"filePatterns": {
+		"include": [
+			"**/*.ts",
+			"**/*.tsx",
+			"**/*.js",
+			"**/*.jsx",
+			"**/*.json",
+			"**/*.md",
+			"**/*.yml",
+			"**/*.yaml",
+			"**/*.html",
+			"**/*.css",
+			"**/*.scss",
+			"**/*.sh",
+			"**/*.mjs",
+			"**/*.cjs"
+		],
+		"exclude": [
+			"node_modules/**",
+			"dist/**",
+			"build/**",
+			"out/**",
+			".git/**",
+			"coverage/**",
+			".turbo/**",
+			"**/*.min.js",
+			"**/*.min.css",
+			"pnpm-lock.yaml",
+			"yarn.lock",
+			"package-lock.json"
+		]
+	},
+	"replacements": {
+		"baby": "baby",
+		"Baby": "BABY",
+		"KILO": "BABY",
+		"kilocode": "baby",
+		"KiloCode": "BABY",
+		"KILOCODE": "BABY",
+		"kilocode.ai": "baby.dev",
+		"kilocode.ai/": "baby.dev/",
+		"Baby-Org": "BABY-Org",
+		"Kilo_Org": "BABY_Org",
+		"kilo_code": "baby",
+		"baby-code": "baby",
+		"baby.code": "baby",
+		"kiloCode": "bABY",
+		"KILO_CODE": "BABY",
+		"KILO-CODE": "B-A-B-Y",
+		"KILO.CODE": "B.A.B.Y"
+	},
+	"fileRenames": {
+		"kilocode": "baby",
+		"baby-code": "baby",
+		"kilo_code": "baby",
+		"KiloCode": "BABY",
+		"KILOCODE": "BABY"
+	},
+	"specialHandling": {
+		"packageNames": {
+			"baby-code": "baby",
+			"@kilocode/": "@baby/",
+			"@baby-code/": "@baby/",
+			"@roo-code/": "@baby/"
+		},
+		"commandPrefixes": {
+			"baby-code": "baby",
+			"kilocode": "baby"
+		},
+		"viewIds": {
+			"baby-code": "baby",
+			"kilocode": "baby"
+		},
+		"extensionIds": {
+			"kilocode.Baby-Code": "baby.BABY-BABY",
+			"kilocode.baby-code": "baby.baby"
+		}
+	}
+}

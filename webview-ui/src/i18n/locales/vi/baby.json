@@ -1,0 +1,134 @@
+{
+	"welcome": {
+		"greeting": "Chào mừng bạn đến với baby Code!",
+		"introText1": "baby Code là một agent lập trình AI miễn phí và mã nguồn mở.",
+		"introText2": "Hoạt động với các mô hình AI mới nhất như Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1, và hơn 450 mô hình khác.",
+		"introText3": "Tạo tài khoản miễn phí và nhận token trị giá $20 để sử dụng với bất kỳ mô hình AI nào.",
+		"ctaButton": "Tạo tài khoản miễn phí",
+		"manualModeButton": "Sử dụng khóa API của riêng bạn",
+		"alreadySignedUp": "Đã đăng ký?",
+		"loginText": "Đăng nhập tại đây"
+	},
+	"lowCreditWarning": {
+		"addCredit": "Thêm tín dụng",
+		"lowBalance": "Số dư baby Code của bạn thấp"
+	},
+	"notifications": {
+		"toolRequest": "Yêu cầu công cụ đang chờ phê duyệt",
+		"browserAction": "Hành động trình duyệt đang chờ phê duyệt",
+		"command": "Lệnh đang chờ phê duyệt"
+	},
+	"settings": {
+		"sections": {
+			"mcp": "Máy chủ MCP"
+		},
+		"contextManagement": {
+			"allowVeryLargeReads": {
+				"label": "Cho phép đọc tệp rất lớn",
+				"description": "Khi bật, baby Code sẽ thực hiện đọc tệp hoặc đầu ra MCP rất lớn ngay cả khi có khả năng cao làm tràn cửa sổ ngữ cảnh (kích thước nội dung >80% cửa sổ ngữ cảnh)."
+			}
+		},
+		"provider": {
+			"account": "Tài khoản baby Code",
+			"apiKey": "Khóa API baby Code",
+			"login": "Đăng nhập vào baby Code",
+			"logout": "Đăng xuất khỏi baby Code"
+		},
+		"systemNotifications": {
+			"label": "Bật thông báo hệ thống",
+			"description": "Khi bật, baby Code sẽ gửi thông báo hệ thống cho các sự kiện quan trọng như hoàn thành nhiệm vụ hoặc lỗi.",
+			"testButton": "Kiểm tra thông báo",
+			"testTitle": "baby Code",
+			"testMessage": "Đây là thông báo kiểm tra từ baby Code."
+		}
+	},
+	"chat": {
+		"condense": {
+			"wantsToCondense": "baby Code muốn tóm tắt cuộc trò chuyện của bạn",
+			"condenseConversation": "Tóm tắt cuộc trò chuyện"
+		}
+	},
+	"newTaskPreview": {
+		"task": "Nhiệm vụ"
+	},
+	"profile": {
+		"title": "Hồ sơ",
+		"dashboard": "Bảng điều khiển",
+		"logOut": "Đăng xuất",
+		"currentBalance": "SỐ DƯ HIỆN TẠI",
+		"loading": "Đang tải..."
+	},
+	"docs": "Tài liệu",
+	"rules": {
+		"tooltip": "Quản lý Quy tắc & Quy trình làm việc baby Code",
+		"ariaLabel": "Quy tắc baby Code",
+		"tabs": {
+			"rules": "Quy tắc",
+			"workflows": "Quy trình làm việc"
+		},
+		"description": {
+			"rules": "Quy tắc cho phép bạn cung cấp hướng dẫn cho baby Code mà nó phải tuân theo trong tất cả các chế độ và cho tất cả các prompt. Chúng là một cách bền vững để bao gồm ngữ cảnh và tùy chọn cho tất cả các cuộc trò chuyện trong workspace của bạn hoặc toàn cầu.",
+			"workflows": "Quy trình làm việc là một mẫu được chuẩn bị cho một cuộc trò chuyện. Quy trình làm việc cho phép bạn xác định các prompt mà bạn sử dụng thường xuyên, và có thể bao gồm một loạt các bước để hướng dẫn baby Code thông qua các tác vụ lặp đi lặp lại, chẳng hạn như triển khai dịch vụ hoặc gửi PR. Để gọi quy trình làm việc, hãy nhập",
+			"workflowsInChat": "trong chat."
+		},
+		"sections": {
+			"globalRules": "Quy tắc Toàn cầu",
+			"workspaceRules": "Quy tắc Workspace",
+			"globalWorkflows": "Quy trình làm việc Toàn cầu",
+			"workspaceWorkflows": "Quy trình làm việc Workspace"
+		},
+		"validation": {
+			"invalidFileExtension": "Chỉ cho phép phần mở rộng .md, .txt hoặc không có phần mở rộng"
+		},
+		"placeholders": {
+			"workflowName": "tên-quy-trình-làm-việc (.md, .txt hoặc không có phần mở rộng)",
+			"ruleName": "tên-quy-tắc (.md, .txt hoặc không có phần mở rộng)"
+		},
+		"newFile": {
+			"newWorkflowFile": "Tệp quy trình làm việc mới...",
+			"newRuleFile": "Tệp quy tắc mới..."
+		}
+	},
+	"taskTimeline": {
+		"tooltip": {
+			"messageTypes": {
+				"browser_action_launch": "khởi chạy trình duyệt",
+				"browser_action": "hành động trình duyệt",
+				"browser_action_result": "kết quả hành động trình duyệt",
+				"checkpoint_saved": "đã lưu điểm kiểm tra",
+				"command_output": "kết quả lệnh",
+				"command": "thực thi lệnh",
+				"completion_result": "kết quả hoàn thành",
+				"error": "thông báo lỗi",
+				"followup": "câu hỏi tiếp theo",
+				"condense_context": "thu gọn ngữ cảnh",
+				"mcp_server_response": "Phản hồi từ máy chủ MCP",
+				"reasoning": "Suy luận AI",
+				"unknown": "loại tin nhắn không xác định",
+				"tool": "sử dụng công cụ",
+				"text": "Phản hồi của AI",
+				"use_mcp_server": "Sử dụng máy chủ MCP",
+				"user": "phản hồi của người dùng"
+			},
+			"clickToScroll": "Xem {{messageType}} (#{{messageNumber}})"
+		}
+	},
+	"userFeedback": {
+		"editCancel": "Hủy",
+		"send": "Gửi",
+		"restoreAndSend": "Khôi phục & Gửi"
+	},
+	"ideaSuggestionsBox": {
+		"newHere": "Mới ở đây?",
+		"suggestionText": "<suggestionButton>Nhấp vào đây</suggestionButton> để có một ý tưởng tuyệt vời, sau đó chạm vào <sendIcon /> và xem tôi làm phép thuật!",
+		"ideas": {
+			"idea1": "Tạo một hình cầu 3D quay và phát sáng phản ứng với chuyển động chuột. Làm cho ứng dụng hoạt động trong trình duyệt.",
+			"idea2": "Tạo một trang web portfolio cho nhà phát triển phần mềm Python",
+			"idea3": "Tạo một bản mô phỏng ứng dụng tài chính trong trình duyệt. Sau đó kiểm tra xem nó có hoạt động không",
+			"idea4": "Tạo một trang web thư mục chứa các mô hình tạo video AI tốt nhất hiện tại",
+			"idea5": "Tạo một trình tạo gradient CSS xuất các stylesheet tùy chỉnh và hiển thị bản xem trước trực tiếp",
+			"idea6": "Tạo các thẻ tiết lộ nội dung động một cách đẹp mắt khi di chuột qua",
+			"idea7": "Tạo một trường sao tương tác êm dịu di chuyển theo cử chỉ chuột"
+		}
+	}
+}

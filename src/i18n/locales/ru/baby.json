@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "Настройки успешно импортированы."
+	},
+	"userFeedback": {
+		"message_update_failed": "Не удалось обновить сообщение",
+		"no_checkpoint_found": "Контрольная точка перед этим сообщением не найдена",
+		"message_updated": "Сообщение успешно обновлено"
+	},
+	"lowCreditWarning": {
+		"title": "Предупреждение о низком балансе!",
+		"message": "Проверьте, можете ли вы пополнить счет бесплатными кредитами или приобрести дополнительные!"
+	},
+	"notLoggedInError": "Не удается выполнить запрос, убедитесь, что вы подключены и вошли в систему с выбранным провайдером.\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "Удалить",
+			"confirmDelete": "Вы уверены, что хотите удалить {{filename}}?",
+			"deleted": "{{filename}} удален"
+		},
+		"errors": {
+			"noWorkspaceFound": "Папка рабочего пространства не найдена",
+			"fileAlreadyExists": "Файл {{filename}} уже существует",
+			"failedToCreateRuleFile": "Не удалось создать файл правила.",
+			"failedToDeleteRuleFile": "Не удалось удалить файл правила."
+		},
+		"templates": {
+			"workflow": {
+				"description": "Описание рабочего процесса здесь...",
+				"stepsHeader": "## Шаги",
+				"step1": "Шаг 1",
+				"step2": "Шаг 2"
+			},
+			"rule": {
+				"description": "Описание правила здесь...",
+				"guidelinesHeader": "## Руководящие принципы",
+				"guideline1": "Принцип 1",
+				"guideline2": "Принцип 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "Генератор сообщений о коммитах baby Code активирован",
+		"gitNotFound": "⚠️ Git репозиторий не найден или git недоступен",
+		"gitInitError": "⚠️ Ошибка инициализации Git: {{error}}",
+		"generating": "baby: Генерируется сообщение коммита...",
+		"noChanges": "baby: Не найдено изменений для анализа",
+		"generated": "baby: Сообщение коммита сгенерировано!",
+		"generationFailed": "baby: Не удалось создать сообщение коммита: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: Генерация сообщения с использованием неподготовленных изменений",
+		"activationFailed": "baby: Не удалось активировать генератор сообщений: {{error}}",
+		"providerRegistered": "baby: Поставщик сообщения коммита зарегистрирован"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"enabled": "$(sparkle) baby Автодополнение",
+			"warning": "$(warning) baby Автодополнение",
+			"disabled": "$(circle-slash) baby Автодополнение",
+			"tooltip": {
+				"sessionTotal": "Общая стоимость сессии:",
+				"disabled": "Автодополнение baby Code (отключено)",
+				"model": "Модель:",
+				"tokenError": "Для использования автозаполнения должен быть установлен действительный токен",
+				"lastCompletion": "Последнее завершение:",
+				"basic": "Автодополнение baby Code"
+			},
+			"cost": {
+				"lessThanCent": "<$0,01",
+				"zero": "0,00 ₽"
+			}
+		},
+		"toggleMessage": "baby Автодополнение {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"analyzing": "Анализирую ваш код...",
+			"generating": "Создание предлагаемых правок...",
+			"processing": "Обработка предлагаемых правок...",
+			"showing": "Отображение предложенных правок...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: Быстрая Задача",
+			"placeholder": "напр., 'переработать эту функцию, чтобы сделать её более эффективной'"
+		},
+		"commands": {
+			"displaySuggestions": "Показать предлагаемые правки",
+			"generateSuggestions": "baby Code: Создать Предлагаемые Изменения",
+			"cancelSuggestions": "Отменить предложенные правки",
+			"applyCurrentSuggestion": "Применить текущее предложенное изменение",
+			"category": "baby Code",
+			"applyAllSuggestions": "Применить все предложенные правки",
+			"promptCodeSuggestion": "Быстрое задание"
+		},
+		"codeAction": {
+			"title": "baby Code: Предлагаемые правки"
+		},
+		"chatParticipant": {
+			"description": "Я могу помочь вам с быстрыми задачами и предложенными изменениями.",
+			"fullName": "baby Code Агент",
+			"name": "Агент"
+		},
+		"messages": {
+			"provideCodeSuggestions": "Предлагаю код..."
+		}
+	}
+}

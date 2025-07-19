@@ -1,0 +1,107 @@
+{
+	"info": {
+		"settings_imported": "นำเข้าการตั้งค่าเรียบร้อยแล้ว"
+	},
+	"userFeedback": {
+		"message_update_failed": "ล้มเหลวในการอัปเดตข้อความ",
+		"no_checkpoint_found": "ไม่พบ checkpoint ก่อนข้อความนี้",
+		"message_updated": "อัปเดตข้อความเรียบร้อยแล้ว"
+	},
+	"lowCreditWarning": {
+		"title": "คำเตือนเครดิตต่ำ!",
+		"message": "ตรวจสอบดูว่าคุณสามารถเติมเครดิตฟรีหรือซื้อเพิ่มได้หรือไม่!"
+	},
+	"notLoggedInError": "ไม่สามารถดำเนินการคำขอได้ ตรวจสอบให้แน่ใจว่าคุณเชื่อมต่อและเข้าสู่ระบบกับผู้ให้บริการที่เลือก\n\n{{error}}",
+	"rules": {
+		"actions": {
+			"delete": "ลบ",
+			"confirmDelete": "คุณแน่ใจหรือไม่ว่าต้องการลบ {{filename}}?",
+			"deleted": "ลบ {{filename}} แล้ว"
+		},
+		"errors": {
+			"noWorkspaceFound": "ไม่พบโฟลเดอร์ workspace",
+			"fileAlreadyExists": "ไฟล์ {{filename}} มีอยู่แล้ว",
+			"failedToCreateRuleFile": "ล้มเหลวในการสร้างไฟล์กฎ",
+			"failedToDeleteRuleFile": "ล้มเหลวในการลบไฟล์กฎ"
+		},
+		"templates": {
+			"workflow": {
+				"description": "คำอธิบาย workflow ที่นี่...",
+				"stepsHeader": "## ขั้นตอน",
+				"step1": "ขั้นตอนที่ 1",
+				"step2": "ขั้นตอนที่ 2"
+			},
+			"rule": {
+				"description": "คำอธิบายกฎที่นี่...",
+				"guidelinesHeader": "## แนวทาง",
+				"guideline1": "แนวทางที่ 1",
+				"guideline2": "แนวทางที่ 2"
+			}
+		}
+	},
+	"commitMessage": {
+		"activated": "เครื่องมือสร้างข้อความการคอมมิตโค้ด baby ถูกเปิดใช้งานแล้ว",
+		"gitNotFound": "⚠️ ไม่พบที่เก็บข้อมูล Git หรือไม่มี git",
+		"gitInitError": "⚠️ เกิดข้อผิดพลาดในการเริ่มต้น Git: {{error}}",
+		"generating": "baby: กำลังสร้างข้อความคอมมิต...",
+		"noChanges": "baby: ไม่พบการเปลี่ยนแปลงให้วิเคราะห์",
+		"generated": "baby: สร้างข้อความคอมมิตแล้ว!",
+		"generationFailed": "baby: ไม่สามารถสร้างข้อความคอมมิตได้: {{errorMessage}}",
+		"generatingFromUnstaged": "baby: กำลังสร้างข้อความโดยใช้การเปลี่ยนแปลงที่ยังไม่ได้นำเข้าสู่ขั้นตอน",
+    "activationFailed": "baby: ล้มเหลวในการเปิดใช้งานตัวสร้างข้อความ: {{error}}",
+		"providerRegistered": "baby: ลงทะเบียนผู้ให้บริการข้อความคอมมิตแล้ว"
+	},
+	"autocomplete": {
+		"statusBar": {
+			"warning": "$(warning) baby เติมคำอัตโนมัติ",
+			"enabled": "$(sparkle) baby เติมคำอัตโนมัติ",
+			"disabled": "$(circle-slash) baby เติมคำอัตโนมัติ",
+			"tooltip": {
+				"lastCompletion": "การป้อนข้อมูลล่าสุด:",
+				"disabled": "คำสั่งอัตโนมัติของ baby Code (ปิดการใช้งาน)",
+				"tokenError": "ต้องตั้งค่าโทเค็นที่ถูกต้องเพื่อใช้การเติมข้อความอัตโนมัติ",
+				"basic": "การเติมคำอัตโนมัติ baby Code",
+				"model": "โมเดล:",
+				"sessionTotal": "ค่าใช้จ่ายรวมของเซสชัน:"
+			},
+			"cost": {
+				"zero": "฿0.00",
+				"lessThanCent": "<฿0.01"
+			}
+		},
+		"toggleMessage": "baby เติมคำอัตโนมัติ {{status}}"
+	},
+	"ghost": {
+		"progress": {
+			"generating": "กำลังสร้างคำแนะนำการแก้ไข...",
+			"analyzing": "กำลังวิเคราะห์โค้ดของคุณ...",
+			"processing": "กำลังประมวลผลข้อแก้ไขที่แนะนำ...",
+			"showing": "กำลังแสดงข้อเสนอแนะในการแก้ไข...",
+			"title": "baby Code"
+		},
+		"input": {
+			"title": "baby Code: งานด่วน",
+			"placeholder": "เช่น 'ปรับโครงสร้างฟังก์ชันนี้ให้มีประสิทธิภาพมากขึ้น'"
+		},
+		"commands": {
+			"generateSuggestions": "baby Code: สร้างการแก้ไขที่แนะนำ",
+			"displaySuggestions": "แสดงคำแนะนำการแก้ไข",
+			"applyCurrentSuggestion": "ใช้การแก้ไขที่แนะนำในปัจจุบัน",
+			"cancelSuggestions": "ยกเลิกการแก้ไขที่แนะนำ",
+			"applyAllSuggestions": "ใช้การแก้ไขที่แนะนำทั้งหมด",
+			"category": "baby Code",
+			"promptCodeSuggestion": "งานด่วนพร้อมคำแนะนำ"
+		},
+		"codeAction": {
+			"title": "baby Code: การแก้ไขที่แนะนำ"
+		},
+		"chatParticipant": {
+			"fullName": "baby Code เอเจนท์",
+			"name": "ตัวแทน",
+			"description": "ฉันสามารถช่วยคุณในการทำงานที่รวดเร็วและแนะนำการแก้ไขได้"
+		},
+		"messages": {
+			"provideCodeSuggestions": "กำลังเสนอคำแนะนำเกี่ยวกับโค้ด..."
+		}
+	}
+}
