@@ -57,3 +57,4 @@ Baby Code is a direct fork from Roo Code, but also includes the following featur
 ## Extension Development
 
 For details on building and developing the extension, see [DEVELOPMENT.md](/DEVELOPMENT.md)
+# BABY-Extensions
