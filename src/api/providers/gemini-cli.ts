@@ -295,17 +295,15 @@ export class GeminiCliHandler extends BaseProvider implements SingleCompletionHa
 	}
 
 	override getModel() {
-		return {
-			id: "gemini-cli",
-			info: {
-				contextWindow: 1000000,
-				supportsPromptCache: false,
-				maxTokens: 8192,
-				supportsFunctionCalling: false,
-				supportsVision: false,
-				supportsStreaming: true,
-			},
-		}
+		const modelId = this.options.apiModelId
+		// Handle :thinking suffix before checking if model exists
+		const baseModelId = modelId?.endsWith(":thinking") ? modelId.replace(":thinking", "") : modelId
+		let id =
+			baseModelId && baseModelId in geminiCliModels ? (baseModelId as GeminiCliModelId) : geminiCliDefaultModelId
+		const info: ModelInfo = geminiCliModels[id]
+
+		// Return the cleaned model ID
+		return { id, info }
 	}
 
 	async completePrompt(prompt: string): Promise<string> {

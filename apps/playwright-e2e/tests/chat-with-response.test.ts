@@ -10,7 +10,7 @@ test.describe("Full E2E Test", () => {
 	test("should configure credentials and send a message", async ({ workbox: page }: TestFixtures) => {
 		await verifyExtensionInstalled(page)
 
-		await waitForWebviewText(page, "Welcome to B.A.B.Y.(Basic assistent bring your need!")
+		await waitForWebviewText(page, "Welcome to B.A.B.Y.(Basic Assistant Brings Your Help!")
 
 		await configureApiKeyThroughUI(page)
 

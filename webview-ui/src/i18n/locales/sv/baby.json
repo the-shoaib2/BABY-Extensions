@@ -3,7 +3,6 @@
 		"greeting": "Välkommen till baby Code!",
 		"introText1": "baby Code är en gratis, öppen källkods AI-kodningsagent.",
 		"introText2": "Den fungerar med de senaste AI-modellerna som Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1, och över 450 andra.",
-		"introText3": "Skapa ett gratis konto och få tokens värda $20 att använda med vilken AI-modell som helst.",
 		"ctaButton": "Skapa gratis konto",
 		"manualModeButton": "Använd din egen API-nyckel",
 		"alreadySignedUp": "Redan registrerad?",

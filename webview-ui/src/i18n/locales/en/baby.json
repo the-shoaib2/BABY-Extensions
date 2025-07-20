@@ -1,9 +1,8 @@
 {
 	"welcome": {
-		"greeting": "Welcome to B.A.B.Y.(Basic assistent bring your need!",
-		"introText1": "baby Code is a free, open source AI coding agent.",
-		"introText2": "It works with the latest AI models like Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1, and 450+ more.",
-		"introText3": "Create a free account and get $20 worth of tokens to use across any AI model.",
+		"greeting": "Welcome to B.A.B.Y.(Basic Assistant Brings Your Help!",
+		"introText1": "B.A.B.Y. Code is a powerful, open source AI coding assistant.",
+		"introText2": "It works with the latest AI models like Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1, and 50+ more.",
 		"ctaButton": "Create a free account",
 		"manualModeButton": "Use your own API key",
 		"alreadySignedUp": "Already signed up?",
@@ -131,4 +130,4 @@
 			"idea7": "Create a calming interactive starfield that moves with mouse gestures"
 		}
 	}
-} 
+}

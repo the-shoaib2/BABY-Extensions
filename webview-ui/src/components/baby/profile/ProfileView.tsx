@@ -175,7 +175,7 @@ const ProfileView: React.FC<ProfileViewProps> = ({ onDone }) => {
 							</div>
 						) : (
 							<div className="flex flex-col items-center pr-3">
-								<babyCodeAuth className="w-full" />
+								{/* <babyCodeAuth className="w-full" /> */}
 							</div>
 						)}
 					</div>

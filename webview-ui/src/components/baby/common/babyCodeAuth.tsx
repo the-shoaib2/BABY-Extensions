@@ -23,7 +23,7 @@ const BabyCodeAuth: React.FC<babyCodeAuthProps> = ({ onManualConfigClick, classN
 			<h2 className="m-0 p-0 mb-4">{t("baby:welcome.greeting")}</h2>
 			<p className="text-center mb-2">{t("baby:welcome.introText1")}</p>
 			<p className="text-center mb-2">{t("baby:welcome.introText2")}</p>
-			<p className="text-center mb-5">{t("baby:welcome.introText3")}</p>
+			{/* <p className="text-center mb-5">{t("baby:welcome.introText3")}</p> */}
 
 			<div className="w-full flex flex-col gap-5">
 				<ButtonLink

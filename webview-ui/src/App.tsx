@@ -24,7 +24,7 @@ import { useAddNonInteractiveClickListener } from "./components/ui/hooks/useNonI
 import { BabyCodeErrorBoundary } from "./baby/babyCodeErrorBoundary"
 import { TooltipProvider } from "./components/ui/tooltip"
 import { STANDARD_TOOLTIP_DELAY } from "./components/ui/standard-tooltip"
-import { usebabyIdentity } from "./utils/baby/usebabyIdentity"
+import { useBabyIdentity } from "./utils/baby/usebabyIdentity"
 
 type Tab = "settings" | "history" | "mcp" | "modes" | "chat" | "marketplace" | "account" | "profile" // babycode_change: add "profile"
 
@@ -153,7 +153,7 @@ const App = () => {
 	}, [shouldShowAnnouncement])
 
 	// babycode_change start
-	const telemetryDistinctId = usebabyIdentity(apiConfiguration?.babycodeToken ?? "", machineId ?? "")
+	const telemetryDistinctId = useBabyIdentity(apiConfiguration?.babycodeToken ?? "", machineId ?? "")
 	useEffect(() => {
 		if (didHydrateState) {
 			telemetryClient.updateTelemetryState(telemetrySetting, telemetryKey, telemetryDistinctId)
@@ -188,9 +188,7 @@ const App = () => {
 				<div className="text-center">
 					<div className="codicon codicon-loading animate-spin text-2xl mb-2"></div>
 					<div>Loading...</div>
-					<div className="text-xs mt-2 text-vscode-descriptionForeground">
-						Waiting for extension state...
-					</div>
+					<div className="text-xs mt-2 text-vscode-descriptionForeground">Waiting for extension state...</div>
 				</div>
 			</div>
 		)

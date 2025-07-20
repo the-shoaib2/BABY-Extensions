@@ -3,7 +3,6 @@
 		"greeting": "Καλώς ήρθες στο baby Code!",
 		"introText1": "Το baby Code είναι ένας δωρεάν, ανοιχτού κώδικα AI coding agent.",
 		"introText2": "Λειτουργεί με τα πιο πρόσφατα μοντέλα AI όπως Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1, και άλλα 450+.",
-		"introText3": "Δημιούργησε έναν δωρεάν λογαριασμό και πάρε $20 σε tokens για χρήση με οποιοδήποτε μοντέλο AI.",
 		"ctaButton": "Δημιουργία δωρεάν λογαριασμού",
 		"manualModeButton": "Χρησιμοποίησε το δικό σου API key",
 		"alreadySignedUp": "Έχεις ήδη εγγραφεί;",

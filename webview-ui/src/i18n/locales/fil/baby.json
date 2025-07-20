@@ -3,7 +3,6 @@
 		"greeting": "Maligayang pagdating sa baby Code!",
 		"introText1": "Ang baby Code ay isang libreng, open source AI coding agent.",
 		"introText2": "Gumagana ito sa pinakabagong AI models tulad ng Claude 4 Sonnet, Gemini 2.5 Pro, GPT-4.1, at higit 450 pang iba.",
-		"introText3": "Gumawa ng libreng account at makakuha ng $20 na tokens para gamitin sa kahit anong AI model.",
 		"ctaButton": "Gumawa ng libreng account",
 		"manualModeButton": "Gamitin ang sarili mong API key",
 		"alreadySignedUp": "Nag-sign up ka na ba?",

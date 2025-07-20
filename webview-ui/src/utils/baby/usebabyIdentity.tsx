@@ -2,7 +2,7 @@ import { useEffect, useState } from "react"
 import { ProfileDataResponsePayload } from "@roo/WebviewMessage"
 import { vscode } from "@/utils/vscode"
 
-export function usebabyIdentity(babycodeToken: string, machineId: string) {
+export function useBabyIdentity(babycodeToken: string, machineId: string) {
 	const [babyIdentity, setbabyIdentity] = useState("")
 	useEffect(() => {
 		const handleMessage = (event: MessageEvent) => {
