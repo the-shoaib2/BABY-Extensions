@@ -15,7 +15,6 @@ import { useExtensionState } from "@/context/ExtensionStateContext"
 import { useAppTranslation } from "@/i18n/TranslationContext"
 import { Tab, TabContent, TabHeader } from "@src/components/common/Tab"
 import { Button } from "@src/components/ui"
-import babyCodeAuth from "../common/babyCodeAuth"
 
 interface ProfileViewProps {
 	onDone: () => void
