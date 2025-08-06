@@ -608,7 +608,7 @@
 		"strip-ansi": "^7.1.0",
 		"strip-bom": "^5.0.0",
 		"tiktoken": "^1.0.21",
-		"tmp": "^0.2.3",
+		"tmp": "^0.2.4",
 		"tree-sitter-wasms": "^0.1.12",
 		"turndown": "^7.2.0",
 		"uri-js": "^4.4.1",
